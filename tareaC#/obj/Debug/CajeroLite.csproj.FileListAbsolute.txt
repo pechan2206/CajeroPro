@@ -1,0 +1,28 @@
+C:\Users\AdminSena\Desktop\C##\tareaC#\obj\Debug\CajeroLite.csproj.AssemblyReference.cache
+C:\Users\AdminSena\Desktop\C##\tareaC#\obj\Debug\CajeroLite.csproj.CoreCompileInputs.cache
+C:\Users\AdminSena\Desktop\C##\tareaC#\bin\Debug\CajeroLite.exe.config
+C:\Users\AdminSena\Desktop\C##\tareaC#\bin\Debug\CajeroLite.exe
+C:\Users\AdminSena\Desktop\C##\tareaC#\bin\Debug\CajeroLite.pdb
+C:\Users\AdminSena\Desktop\C##\tareaC#\obj\Debug\CajeroLite.exe
+C:\Users\AdminSena\Desktop\C##\tareaC#\obj\Debug\CajeroLite.pdb
+E:\C##\tareaC#\obj\Debug\CajeroLite.csproj.AssemblyReference.cache
+E:\C##\tareaC#\obj\Debug\CajeroLite.exe.config
+E:\C##\tareaC#\obj\Debug\CajeroLite.csproj.CoreCompileInputs.cache
+E:\C##\tareaC#\obj\Debug\CajeroLite.exe
+E:\C##\tareaC#\obj\Debug\CajeroLite.pdb
+C:\Users\migue\OneDrive\Desktop\C##\tareaC#\obj\Debug\CajeroLite.csproj.AssemblyReference.cache
+C:\Users\migue\OneDrive\Desktop\C##\tareaC#\obj\Debug\CajeroLite.exe.config
+C:\Users\migue\OneDrive\Desktop\C##\tareaC#\obj\Debug\CajeroLite.csproj.CoreCompileInputs.cache
+C:\Users\migue\OneDrive\Desktop\C##\tareaC#\obj\Debug\CajeroLite.exe
+C:\Users\migue\OneDrive\Desktop\C##\tareaC#\obj\Debug\CajeroLite.pdb
+C:\Users\migue\OneDrive\Desktop\C##\tareaC#\bin\Debug\CajeroLite.exe.config
+C:\Users\migue\OneDrive\Desktop\C##\tareaC#\bin\Debug\CajeroLite.exe
+C:\Users\migue\OneDrive\Desktop\C##\tareaC#\bin\Debug\CajeroLite.pdb
+E:\este si es\C##\tareaC#\bin\Debug\CajeroLite.exe.config
+E:\este si es\C##\tareaC#\bin\Debug\CajeroLite.exe
+E:\este si es\C##\tareaC#\bin\Debug\CajeroLite.pdb
+E:\este si es\C##\tareaC#\obj\Debug\CajeroLite.csproj.AssemblyReference.cache
+E:\este si es\C##\tareaC#\obj\Debug\CajeroLite.exe.config
+E:\este si es\C##\tareaC#\obj\Debug\CajeroLite.csproj.CoreCompileInputs.cache
+E:\este si es\C##\tareaC#\obj\Debug\CajeroLite.exe
+E:\este si es\C##\tareaC#\obj\Debug\CajeroLite.pdb
